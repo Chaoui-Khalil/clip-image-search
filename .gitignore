@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+
+# données lourdes (on garde seulement demo/)
+data/raw/
+data/processed/
+embeddings/
+results/figures/

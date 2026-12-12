@@ -1,0 +1,9 @@
+{
+  "Recall@1": 0.2989293044187829,
+  "Recall@5": 0.5332212358744838,
+  "Recall@10": 0.6319329393437353,
+  "median_rank": 5.0,
+  "n_queries": 40441,
+  "n_images": 8091,
+  "model": "openai/clip-vit-base-patch32"
+}
