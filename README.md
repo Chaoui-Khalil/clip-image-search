@@ -1,9 +1,20 @@
 # 🔎 CLIP Image Search
 
+<p align="center">
+  <a href="https://clip-image-search-khalil.streamlit.app/">
+    <img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Ouvrir l'app Streamlit" height="40">
+  </a>
+</p>
+
+<p align="center">
+  <b>👉 <a href="https://clip-image-search-khalil.streamlit.app/">Essayer la démo en ligne</a> 👈</b>
+</p>
+
+> ℹ️ La démo en ligne utilise un échantillon de 1000 images. Le projet complet fonctionne sur 8000 images en local.
+
 Moteur de recherche d'images sémantique basé sur **CLIP** (OpenAI).
 Décris ce que tu cherches en une phrase, ou donne une image, et le moteur retrouve les images les plus proches, sans mots-clés ni étiquettes.
 
-**🌐 Démo en ligne :** _(ajoute ton lien ici après le déploiement)_
 
 ## Fonctionnalités
 
