@@ -17,6 +17,13 @@ EMBEDDINGS_DIR = ROOT_DIR / "embeddings"
 IMAGE_EMBEDDINGS_PATH = EMBEDDINGS_DIR / "image_embeddings.npy"
 IMAGE_PATHS_JSON = EMBEDDINGS_DIR / "image_paths.json"
 
+# ---------- Mode démo (déploiement) ----------
+DEMO_DIR = ROOT_DIR / "demo"
+if not IMAGES_DIR.exists() and DEMO_DIR.exists():
+    IMAGES_DIR = DEMO_DIR / "Images"
+    IMAGE_EMBEDDINGS_PATH = DEMO_DIR / "image_embeddings.npy"
+    IMAGE_PATHS_JSON = DEMO_DIR / "image_paths.json"
+
 RESULTS_DIR = ROOT_DIR / "results"
 METRICS_DIR = RESULTS_DIR / "metrics"
 FIGURES_DIR = RESULTS_DIR / "figures"
